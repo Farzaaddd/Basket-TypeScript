@@ -1,69 +1,21 @@
 import React from "react";
 import "./App.css";
 import { AiFillStar, AiOutlineStar } from "react-icons/ai";
+import Header from "./Components/Header";
+import { useRoutes } from "react-router-dom";
+import routes from "./routes";
+import CartContextProvider from "./context/cartContext";
 function App() {
+
+  const router = useRoutes(routes);
+
   return (
-    // <ContextDataProvider>
+    <CartContextProvider>
     <div className="app">
-      <header>
-        <a className="logo" href="#">
-          Sabzlearn Shop
-        </a>
-        <a href="#">
-          {/* <AiOutlineShoppingCart className="shop-icon" /> */}
-          <span>2</span>
-        </a>
-      </header>
+    <Header/>
 
       {/* Start Content */}
-
-      <section>
-        <p className="title">All Products:</p>
-      </section>
-      <img className="index-first-bg" src="/hero-gradient.svg" alt="" />
-      <main className="main-index">
-        <div className="card">
-          <img
-            src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
-            alt=""
-          />
-          <main>
-            <p>Test Title ...</p>
-            <div className="card-details">
-              <div>
-                <AiOutlineStar style={{ color: "orange" }} />
-                <AiOutlineStar style={{ color: "orange" }} />
-                <AiOutlineStar style={{ color: "orange" }} />
-                <AiOutlineStar style={{ color: "orange" }} />
-                <AiOutlineStar style={{ color: "orange" }} />
-              </div>
-              <p>231$</p>
-            </div>
-            <button>Add to Basket</button>
-          </main>
-        </div>
-        <div className="card">
-          <img
-            src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
-            alt=""
-          />
-          <main>
-            <p>Test Title ...</p>
-            <div className="card-details">
-              <div>
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-              </div>
-              <p>231$</p>
-            </div>
-            <button>Add to Basket</button>
-          </main>
-        </div>
-      </main>
-
+      {router}
       {/* Finish Content */}
 
       <footer>
@@ -72,7 +24,7 @@ function App() {
         </a>
       </footer>
     </div>
-    // </ContextDataProvider>
+    // </CartContextProvider>
   );
 }
 
