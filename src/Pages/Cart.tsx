@@ -12,11 +12,12 @@ export default function Cart() {
               Remove All Product <AiOutlineDelete className="delete-icon" />
             </button>
           </section>
+
           <main className="card-index">
             <div className="card">
               <img
                 src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
-                alt=""
+                alt="image"
               />
               <main>
                 <p>Test Title ...</p>
@@ -46,7 +47,7 @@ export default function Cart() {
         </>
       ) : (
         <div className="emptyBasket">
-          <img src="/empty.webp" alt="" />
+          <img src="/empty.webp" alt="image" />
           <p>Your Basket Is Empty :((</p>
         </div>
       )}
