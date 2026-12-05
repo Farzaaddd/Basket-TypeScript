@@ -35,11 +35,6 @@ function Card({id, title, image, price, rating}: Product) {
               <div>
                 {Array(Math.ceil(rating.rate)).fill(0).map(()=> (<AiFillStar style={{ color: "orange" }} />))}
                 {Array(5 - Math.ceil(rating.rate)).fill(0).map(()=> (<AiOutlineStar style={{ color: "orange" }} />))}
-                {/* <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} />
-                <AiFillStar style={{ color: "orange" }} /> */}
               </div>
               <p>{price}$</p>
             </div>

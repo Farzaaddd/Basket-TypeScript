@@ -20,7 +20,7 @@ function App() {
 
       <footer>
         <a target={"_blank"} href="https://sabzlearn.ir">
-          Sabzlearn.ir
+          Learned by Sabzlearn.ir 💚
         </a>
       </footer>
     </div>

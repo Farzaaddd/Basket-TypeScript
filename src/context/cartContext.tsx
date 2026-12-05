@@ -22,10 +22,11 @@ const CartContextProvider = ({children} : CartContextProviderProps) => {
 
     // NOTE - This useEffect hook is used to fetch product data from an external API when the component mounts. It sends a GET request to the specified URL, converts the response to JSON, and updates the shop state with the fetched data.
     useEffect(() => {
-        fetch("https://fakestoreapi.com/products")
-        .then(res => res.json())
-        .then(data => setShop(data)
-        )
+        (async () => {
+            const response = await fetch("https://fakestoreapi.com/products");
+            const data = (await response.json()) as Product[];
+            setShop(data);
+        })();
     }, [])
 
     const addProduct = (id: number) => {

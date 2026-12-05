@@ -8,7 +8,7 @@ function Header() {
   return (
       <header>
         <Link className="logo" to="/">
-          Sabzlearn Shop
+          Farzad Shop (TS, React)
         </Link>
         <Link to="/cart">
           <AiOutlineShoppingCart className="shop-icon" />
